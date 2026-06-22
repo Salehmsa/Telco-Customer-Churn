@@ -2,7 +2,7 @@
 
 End-to-end Machine Learning project that predicts which telecom customers are likely to leave (churn), enabling proactive retention strategies.
 
-**[Live Demo](https://telco-customer-churn-app.streamlit.app/)** | **[Dataset (Kaggle)](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)**
+**[Live Demo](https://telco-customer-churn-zzefhf4qj3evygs8xjcnhs.streamlit.app/)** | **[Dataset (Kaggle)](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)**
 
 ---
 
