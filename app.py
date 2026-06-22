@@ -91,7 +91,7 @@ if predict_clicked:
             st.success(f"✅ Customer is likely to **STAY**")
 
         st.markdown("#### Churn Probability")
-        st.progress(churn_prob)
+        st.progress(float(churn_prob))
 
         m1, m2 = st.columns(2)
         m1.metric("Churn Risk", f"{churn_prob:.1%}")
